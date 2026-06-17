@@ -10,6 +10,7 @@ A collection of responsive marketing and branding websites built by [Jeaviit Bha
 | [`jeweliq-studios/`](jeweliq-studios/) | JEWELiQ Studios | Creative studio landing page |
 | [`jewel-studios/`](jewel-studios/) | Jewel Studios | Studio / portfolio website |
 | [`cleancanada/`](cleancanada/) | CleanCanada | Cleaning services site — booking form, before-after sliders, scroll animations |
+| [`sapaan-astro/`](sapaan-astro/) | Astro Sapaan | Full Astro + Tailwind + Vite website — deployed on Vercel |
 
 ## What These Show
 
